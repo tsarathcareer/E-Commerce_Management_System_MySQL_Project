@@ -1,0 +1,21 @@
+Project Overview
+
+This project focuses on designing a well-structured relational database schema and performing business-driven SQL analytics using an E-commerce dataset.
+The objective was to translate real-world business requirements into ER-correct data models, constraints, analytical queries, stored procedures, and triggers.
+
+Key Work & Features
+
+1. Designed a proper ER diagram with fact and dimension tables (orders, customers, products, payments, shipping)
+2. Defined primary keys and foreign key relationships to enforce data integrity
+3. Implemented business rules using SQL, including:
+      - Updating customer loyalty points based on age logic
+      - Classifying sales performance by country (High / Medium / Low)
+      - Identifying top customers by total spend using window functions
+      - Finding high-performing products based on order quantity
+4. Built stored procedures to:
+      - Fetch customer-specific orders
+      - Calculate total customer spending
+5. Used triggers to:
+      - Auto-set default loyalty points
+      - Update product stock automatically after new orders
+6. Applied subqueries, aggregations, CASE statements, and ranking functions
